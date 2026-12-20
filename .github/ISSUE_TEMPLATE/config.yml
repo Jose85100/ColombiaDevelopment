@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Protocolo de participación abierta y seguridad (colombiarisk.com)
+    url: https://colombiarisk.com/proyectos#protocolo-abierto
+    about: Consulta el alcance editorial, las reglas de contraste técnico y los límites institucionales.
+  - name: Reporte privado de seguridad o privacidad (SECURITY.md)
+    url: https://github.com/Jose85100/ColombiaDevelopment/blob/main/SECURITY.md
+    about: Si detectaste PII, secretos o una vulnerabilidad, NO abras un Issue público; sigue la divulgación responsable.

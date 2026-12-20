@@ -1,0 +1,52 @@
+name: Nueva propuesta o escenario territorial / sectorial
+description: Plantea una nueva propuesta de política pública, arquitectura institucional o escenario cuantitativo para evaluación abierta.
+title: "[Propuesta] "
+labels: ["nueva-propuesta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Las propuestas en ColombiaDevelopment están orientadas a legisladores, reguladores y el sector privado, basadas en problemas verificables y datos públicos.
+        **Prohibido incluir datos personales (PII), información confidencial o secretos.**
+
+  - type: input
+    id: destinatarios
+    attributes:
+      label: Destinatarios principales
+      placeholder: "Ej. Congreso, SFC, Ministerio de Agricultura, banca comercial, gobernaciones..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema verificable en Colombia
+      description: Delimita el problema económico, financiero o institucional y a quién afecta.
+    validations:
+      required: true
+
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Arquitectura o solución propuesta
+      description: Describe el diseño económico, técnico o normativo propuesto y sus principales supuestos.
+    validations:
+      required: true
+
+  - type: textarea
+    id: fuentes
+    attributes:
+      label: Fuentes de datos públicos y criterio de falsabilidad
+      description: Qué datos abiertos permitirían modelarla y qué resultado demostraría que la propuesta NO es viable.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: seguridad
+    attributes:
+      label: Declaración de seguridad y privacidad
+      options:
+        - label: Confirmo que esta propuesta NO contiene datos personales (PII), información confidencial ni secretos.
+          required: true
+        - label: Acepto que se discuta y documente públicamente bajo las reglas de CONTRIBUTING.md.
+          required: true
