@@ -1,0 +1,74 @@
+name: Contraste técnico de supuestos, cifras o metodología
+description: Cuestiona un parámetro, escala, supuesto económico o marco normativo con evidencia verificable.
+title: "[Contraste] "
+labels: ["contraste-tecnico"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Usa esta plantilla para auditar supuestos, corregir escalas/unidades o proponer calibraciones con fuentes oficiales verificables.
+        **Prohibido incluir datos personales (PII), bases privadas o secretos.**
+
+  - type: dropdown
+    id: programa
+    attributes:
+      label: Programa / Propuesta
+      options:
+        - "01 - Desarrollo territorial y económico"
+        - "02 - Fraude, identidad y KYC"
+        - "03 - Riesgo y analítica judicial"
+        - "04 - Agroindustria tecnificada y propiedad campesina"
+        - "05 - Integridad pública verificable"
+        - "06 - Capital productivo y propiedad compartida"
+        - "07 - Sostenibilidad y coexistencia ecológica"
+        - "Transversal / Shared"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo de observación
+      options:
+        - "Supuesto económico o financiero"
+        - "Escala, unidades o coherencia matemática"
+        - "Metodología estadística / econométrica"
+        - "Marco normativo, regulatorio o institucional"
+        - "Fuente de datos públicos más reciente"
+        - "Riesgo o límite no documentado"
+    validations:
+      required: true
+
+  - type: textarea
+    id: observacion
+    attributes:
+      label: Qué cifra, supuesto o método estás contrastando
+      description: Indica el archivo, tabla o parámetro exacto y por qué consideras que debe ajustarse.
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidencia
+    attributes:
+      label: Evidencia alternativa y fuentes verificables
+      description: Cita fuentes públicas verificables (DANE, BanRep, SFC, SECOP, SIPSA, IDEAM, normas, papers o datos abiertos).
+    validations:
+      required: true
+
+  - type: textarea
+    id: impacto
+    attributes:
+      label: Ajuste propuesto e impacto esperado
+      description: Describe cómo cambiaría el resultado o la conclusión al incorporar este ajuste.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: seguridad
+    attributes:
+      label: Declaración de seguridad y privacidad
+      options:
+        - label: Confirmo que este aporte NO contiene datos personales (PII), bases privadas, expedientes reservados ni credenciales/secretos.
+          required: true
+        - label: Entiendo que este foro es de contraste técnico abierto y no constituye relación contractual ni asesoría jurídica o financiera.
+          required: true

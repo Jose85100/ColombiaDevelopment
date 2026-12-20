@@ -1,11 +1,11 @@
 # ColombiaDevelopment
 
-Laboratorio técnico de **Colombia Risk**: transforma investigación formulada en Drive en código, modelos, diagramas, pruebas y evidencia reproducible.
+Repositorio técnico abierto de **Colombia Risk** (`https://colombiarisk.com/proyectos`): reúne propuestas estructuradas de política pública, arquitectura institucional y desarrollo económico —con código, modelos, diagramas, pruebas y supuestos explícitos— diseñadas para legisladores, reguladores, banca, gremios, inversionistas y academia, abiertas a contraste técnico bajo protocolo seguro.
 
 ## Sistema de trabajo
-- Investigación e ideación: https://drive.google.com/drive/folders/1ZC9eMthrbclWNSY08OEgcuBJ2vyxipPF
-- Desarrollo técnico: este repositorio.
-- Gobierno institucional: BUSS_Colombia Risk.
+- Publicación y síntesis ejecutiva: https://colombiarisk.com/proyectos
+- Contraste técnico abierto y código reproducible: este repositorio (ver [CONTRIBUTING.md](CONTRIBUTING.md)).
+- Seguridad y protección de datos: [SECURITY.md](SECURITY.md).
 
 ## Programas
 
@@ -32,5 +32,13 @@ Los recursos transversales están en `shared/`; las reglas de investigación y c
 R0 Idea → R1 Formulación → R2 Diseño → R3 Prototipo → R4 Validación → R5 Piloto.
 
 Una idea en Drive no equivale a producto terminado. Cada resultado debe registrar fuente, hipótesis, datos/licencia, versión, pruebas, métricas, limitaciones y trazabilidad.
+
+## Participación abierta, contraste técnico y seguridad
+
+Las propuestas de este repositorio no son proyectos comerciales en ejecución de Colombia Risk ni ofertas de captación o inversión. Están abiertas al escrutinio público para mejorar su rigor antes de cualquier debate legislativo, regulatorio o de inversión:
+
+- **Contraste de supuestos y cifras:** abre un Issue con la plantilla de contraste técnico citando fuentes oficiales verificables.
+- **Ajustes reproducibles:** envía un Pull Request cumpliendo el checklist de [CONTRIBUTING.md](CONTRIBUTING.md) y superando las pruebas automáticas (`pytest`, `ctest` y escaneo de secretos `gitleaks`).
+- **Seguridad y privacidad:** consulta [SECURITY.md](SECURITY.md). Prohibido subir datos personales (PII), expedientes sensibles, bases confidenciales o secretos.
 
 No almacenar PII, expedientes sensibles, secretos ni datos confidenciales. Colombia Risk es independiente de Axioma; Shadow Risk pertenece a Axioma.
