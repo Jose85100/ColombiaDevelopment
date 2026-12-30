@@ -10,7 +10,7 @@
 2. **Información confidencial o bajo reserva:** bases privadas de entidades financieras, contratos no públicos, secretos empresariales o información sujeta a reserva legal.
 3. **Credenciales y secretos:** llaves API, tokens OAuth, llaves SSH, contraseñas, certificados privados o archivos `.env`.
 
-Cualquier *Issue* o *Pull Request* que contenga PII, información reservada o credenciales será rechazado de inmediato y purgado del historial.
+Cualquier *Issue* o *Pull Request* que contenga PII, información reservada o credenciales debe rechazarse y gestionarse como incidente: contener la exposición, restringir su difusión, notificar al mantenedor y coordinar la remediación. Eliminar un archivo o reescribir el historial no garantiza retirar copias ya descargadas.
 
 ---
 

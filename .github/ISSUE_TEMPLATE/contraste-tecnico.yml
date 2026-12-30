@@ -19,8 +19,8 @@ body:
         - "03 - Riesgo y analítica judicial"
         - "04 - Agroindustria tecnificada y propiedad campesina"
         - "05 - Integridad pública verificable"
-        - "06 - Capital productivo y propiedad compartida"
-        - "07 - Sostenibilidad y coexistencia ecológica"
+        - "06 - Capital productivo y propiedad compartida (idea reservada)"
+        - "07 - Sostenibilidad y coexistencia ecológica (idea reservada)"
         - "Transversal / Shared"
     validations:
       required: true

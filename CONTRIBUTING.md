@@ -13,7 +13,7 @@ Este protocolo fija las reglas de **contraste técnico, reproducibilidad y segur
 ### A. Contraste técnico de supuestos, cifras o metodología (Issues)
 Si detectas un supuesto débil, una incongruencia de escala/unidades, una fuente oficial más reciente o un riesgo no contemplado:
 1. Abre un Issue usando la plantilla **«Contraste técnico de supuestos, cifras o metodología»**.
-2. Identifica el programa (`01` a `07`), la cifra o regla observada y aporta **evidencia verificable** (DANE, BanRep, SFC, SECOP, SIPSA, IDEAM, normas o literatura técnica).
+2. Identifica el programa activo (`01` a `05`), la idea reservada (`06` o `07`) o el recurso transversal, la cifra o regla observada y aporta **evidencia verificable** (DANE, BanRep, SFC, SECOP, SIPSA, IDEAM, normas o literatura técnica).
 3. Propón el ajuste concreto y su impacto esperado en el resultado.
 
 ### B. Proponer una nueva iniciativa o escenario (Issues)
@@ -22,6 +22,7 @@ Si quieres sugerir un nuevo programa o un escenario territorial/sectorial adicio
 2. Define el problema verificable, los destinatarios públicos o privados, las fuentes de datos públicos disponibles y un criterio falsable de viabilidad.
 
 ### C. Aportes de código, modelos o calibraciones (Pull Requests)
+Antes de enviar archivos, confirma la titularidad, licencia de los materiales y términos de contribución; consulta la [política propuesta de apertura](docs/OPEN_RELEASE_POLICY.md). Los aportes sin permisos claros no se fusionan. La discusión de propuestas y contraste de evidencia permanecen abiertos.
 1. Haz un *fork* del repositorio y crea una rama descriptiva (`fix/...`, `feat/...`, `calibracion/...`).
 2. Mantén los cambios acotados a un programa o recurso compartido.
 3. Ejecuta las pruebas locales antes de abrir el Pull Request:
@@ -33,6 +34,11 @@ Si quieres sugerir un nuevo programa o un escenario territorial/sectorial adicio
 
 ### D. Mesas técnicas institucionales
 Legisladores, entidades públicas, bancos, gremios o universidades que deseen revisar supuestos en una mesa de trabajo pueden escribir a `contacto@colombiarisk.com` (asunto: `Mesa técnica - Propuestas Colombia Risk`).
+
+---
+
+### E. Replicaciones y cooperación financiada
+Consulta el [catálogo de referencias públicas](docs/PUBLIC_CATALOG.md) y la [hoja de ruta](docs/COMMUNITY_ROADMAP.md). Vincula la publicación original, define el baseline, la licencia de datos y el criterio de aceptación de la replicación. No confundas una contribución voluntaria con un encargo remunerado; los grants y colaboraciones financiadas requieren condiciones acordadas.
 
 ---
 
