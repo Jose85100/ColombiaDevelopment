@@ -2,6 +2,17 @@
 
 Repositorio técnico abierto de **Colombia Risk** (`https://colombiarisk.com/proyectos`): reúne propuestas estructuradas de política pública, arquitectura institucional y desarrollo económico —con código, modelos, diagramas, pruebas y supuestos explícitos— diseñadas para legisladores, reguladores, banca, gremios, inversionistas y academia, abiertas a contraste técnico bajo protocolo seguro.
 
+## Cooperación y desarrollo abierto
+
+ColombiaDevelopment busca que investigadores, desarrolladores, especialistas sectoriales, empresas y entidades puedan aportar evidencia, cuestionar hipótesis y construir componentes reproducibles de interés público. No es una copia de todos los activos de Colombia Risk. La apertura de cada archivo y sus derechos debe verificarse antes de reutilizarlo o redistribuirlo.
+
+**English:** ColombiaDevelopment is Colombia Risk’s public-facing collaborative research and development repository. It brings together economic development, institutional design and reproducible technical proposals. Contributions, independent review and grant-funded work are organized around specific programs; public visibility does not automatically license the reuse of code, documents or data.
+
+- [Catálogo de conocimiento y plataformas públicas](docs/PUBLIC_CATALOG.md) — referencias al Observatorio, publicaciones y herramientas.
+- [Hoja de ruta para colaboración](docs/COMMUNITY_ROADMAP.md) — programas, ideas reservadas y tareas candidatas.
+- [Política propuesta de apertura](docs/OPEN_RELEASE_POLICY.md) — selección, titularidad, licencias, atribución y seguridad.
+- [Preparación de grants y cooperación](docs/FUNDING.md) — paquetes de trabajo, elegibilidad e impacto.
+
 ## Sistema de trabajo
 - Publicación y síntesis ejecutiva: https://colombiarisk.com/proyectos
 - Contraste técnico abierto y código reproducible: este repositorio (ver [CONTRIBUTING.md](CONTRIBUTING.md)).
@@ -16,6 +27,8 @@ Repositorio técnico abierto de **Colombia Risk** (`https://colombiarisk.com/pro
 | 03 | [Riesgo y analítica judicial](programs/03-judicial-risk/README.md) | Provenance, eventos, entity resolution, supervivencia y exposición con revisión humana |
 | 04 | [Agroindustria tecnificada y propiedad campesina](programs/04-agroindustry-farmer-ownership/README.md) | Capital privado, productividad, participación campesina y logística |
 | 05 | [Integridad Pública Verificable](programs/05-public-integrity/README.md) | Anticorrupción, expediente criptográfico, hitos tokenizados, intranets y arquitecturas comparables |
+
+Los códigos 06 (capital productivo y propiedad compartida) y 07 (sostenibilidad y coexistencia ecológica) aparecen en las plantillas de contraste como ideas; todavía no tienen un directorio de programa. Se mantienen reservados hasta completar su formulación.
 
 ## Organización
 
@@ -41,4 +54,4 @@ Las propuestas de este repositorio no son proyectos comerciales en ejecución de
 - **Ajustes reproducibles:** envía un Pull Request cumpliendo el checklist de [CONTRIBUTING.md](CONTRIBUTING.md) y superando las pruebas automáticas (`pytest`, `ctest` y escaneo de secretos `gitleaks`).
 - **Seguridad y privacidad:** consulta [SECURITY.md](SECURITY.md). Prohibido subir datos personales (PII), expedientes sensibles, bases confidenciales o secretos.
 
-No almacenar PII, expedientes sensibles, secretos ni datos confidenciales. Colombia Risk es independiente de Axioma; Shadow Risk pertenece a Axioma.
+No almacenar PII, expedientes sensibles, secretos ni datos confidenciales. Los productos comerciales de Colombia Risk y los activos no autorizados quedan fuera del perímetro de apertura. No confundir acceso público con permiso de reutilización; consultar la política propuesta de apertura.
