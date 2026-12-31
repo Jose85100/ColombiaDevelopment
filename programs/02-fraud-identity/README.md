@@ -43,3 +43,12 @@ flowchart LR
 - `tests/`: pruebas del código del programa.
 
 Toda cifra de prevalencia o precisión citada en investigación debe validarse contra fuente primaria antes de usarse como benchmark.
+
+## Cooperación abierta e inteligencia antifraude
+
+Este programa contribuye al desarrollo metodológico de las herramientas antifraude de Colombia Risk. El [Observatorio CIB-001](https://colombiarisk.com/observatorio/ciberataques-patrones-colombia) analiza fraude digital y victimización a nivel territorial y financiero. **ColombiaDevelopment es la capa de contraste técnico abierto**, no el sistema institucional de reportes de ciudadanos ni una base de números denunciados.
+
+- [Laboratorio de cooperación antifraude](examples/cooperation_lab/README.md): explora escenarios ficticios de verificación adicional, revisión humana, evidencia, corrección y caducidad; ejecuta y amplía las pruebas. No hay datos reales, infraestructura operativa ni comunicación con entidades.
+- [Proponer una mejora técnica](https://github.com/Jose85100/ColombiaDevelopment/issues/new?template=cooperacion_antifraude.yml): contribuye con hipótesis, modelos, métricas de falsos positivos, pruebas de robustez, criterios de publicación agregada, recomendaciones de prevención o mejoras de accesibilidad.
+- Los aportes deben acompañarse de evidencia pública agregada con fuente/licencia o escenarios sintéticos reproducibles. Los cambios se revisan mediante PR, nunca se fusionan automáticamente. Respeta [CONTRIBUTING](../../CONTRIBUTING.md) y [SECURITY](../../SECURITY.md).
+- No publiques números celulares, nombres de presuntos responsables o reportantes, capturas reales, mensajes dañinos, enlaces sospechosos, datos de víctimas, claves ni información confidencial. Para reportes reales utiliza canales institucionales de denuncia u orientación; este repositorio no recibe denuncias ni opera mecanismos de bloqueo o decisión financiera.

@@ -1,0 +1,44 @@
+name: "Programa 02: cooperación antifraude"
+description: "Proponer mejoras técnicas reproducibles al laboratorio abierto; no reportar personas, números ni casos reales."
+title: "[Programa 02] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Este espacio público sirve para mejorar métodos, pruebas y documentación del Programa 02. **No es un canal de denuncias ni de reportes de contactos reales.** No compartas teléfonos, identidades, credenciales, evidencias de víctimas, enlaces sospechosos ni información privada. Usa exclusivamente ejemplos ficticios o estadísticas públicas agregadas con fuente y permiso. Para casos reales, acude a [CAI Virtual](https://caivirtual.policia.gov.co/index.php/denuncie) o a [orientación SFC](https://www.superfinanciera.gov.co/publicaciones/10115896/que-hacer-si-eres-victima/). Para vulnerabilidades, sigue SECURITY.md.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área
+      options:
+        - Validación de señales y falsos positivos
+        - Revisión, corrección y caducidad
+        - Estadística agregada y metodología
+        - Accesibilidad y experiencia preventiva
+        - Pruebas reproducibles con escenarios ficticios
+        - Otro aporte técnico
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Propuesta técnica
+      description: Describe el problema metodológico, tu mejora y el comportamiento esperado. Sin casos o datos de personas.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Cómo verificar el aporte
+      description: Indica escenario sintético, prueba, hipótesis, o referencia oficial agregada verificable y limitaciones.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Seguridad y alcance
+      options:
+        - label: Confirmo que mi aporte no contiene datos personales, contactos reales, secretos, evidencia privada o instrucciones que faciliten abuso.
+          required: true
+        - label: Entiendo que el laboratorio no identifica culpables, no recibe denuncias y no realiza decisiones financieras o bloqueos automáticos.
+          required: true
